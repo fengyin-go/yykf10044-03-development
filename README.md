@@ -2,6 +2,22 @@
 
 育苗技术员在田间离线标记苗木生长、虫害观测和土壤样本，回到网络后核对本机留存记录。
 
+## 冠幅测量 · G2 苗床净距勘查
+
+「冠幅·净距勘查」页面（`/canopy`）把冠幅测量接到窄道通行核查上：
+
+- 每侧按株列出东西/南北两向冠幅读数，标出哪些已实测、哪些还要复测；
+- 净距按「株间通道间距 − 冠幅较大值」推算，西侧由两株同次测量算出 90 厘米，
+  小车至少 75 厘米才能通过；
+- 断线前可把勘查单交到工长手机，手机勘查视图里只有这份旧图；入口实量后可把
+  西侧净距更正为 66 厘米。旧手机不能完成小车入场登记，入口凭实测凭据可以确认 66 厘米；
+- 修剪凭净距勘查单提交手持或有车作业：西侧窄道小车过不去，只能派手持；修剪结果
+  回到冠幅测量待办，既有修剪能回查当时用的两次冠幅；
+- 东侧缺一株读数，始终留本侧复测待办，按原分区领复测。
+
+页面底部「勘查核对」按现场顺序列出各项核对结果；数据单独存在
+`localStorage` 的 `nursery-marker:clearance` 里，可在页面内重置。
+
 界面使用 Vue 3 + Vite + TypeScript。业务数据由
 `frontend/src/data/` 下的本地数据层提供：首次打开用示例数据播种，之后的登记、筛选与状态流转
 结果都持久化在浏览器 `localStorage` 里，刷新或重开浏览器都还在。dev server 已关掉自动打开页面，
@@ -13,7 +29,10 @@
 .
 ├── frontend/                 Vue 3 + Vite + TypeScript 前端（唯一运行单元）
 │   ├── src/views/WorkbenchView.vue|tsx  全部模块共享工作台
+│   ├── src/views/CanopyClearanceView.vue 冠幅/净距勘查工作台
 │   ├── src/domain/           每个模块独立数据计算与状态逻辑
+│   ├── src/domain/clearance.ts    净距推算、勘查单、入口实测与修剪回查
+│   ├── src/composables/useClearance.ts 勘查页的本机状态与在线/离线提示
 │   ├── src/api/local-service.ts   本地数据服务：列表、筛选、动作流转、导出
 │   ├── src/data/             模块元数据 / 示例数据 / localStorage 持久化
 │   └── vite.config.ts        dev server 配置（open: false，无 /api 代理）

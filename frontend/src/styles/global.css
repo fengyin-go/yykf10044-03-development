@@ -253,3 +253,76 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* ==== 冠幅净距勘查 ==== */
+.clearance-banner {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+.clearance-banner.is-offline { border-left: 4px solid #ab6e29; background: #fdf6ec; }
+.clearance-banner.is-online { border-left: 4px solid #175849; background: #eef6f0; }
+.clearance-banner span { color: var(--muted); }
+.stat-hint { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+.panel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+.panel {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 14px 0;
+}
+.panel-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.panel-head h3 { margin: 0; font-size: 15px; }
+.pill { border-radius: 999px; padding: 3px 10px; font-size: 12px; background: #e6ede7; color: #344e40; white-space: nowrap; }
+.pill-ok { background: #dcefdd; color: #14532d; }
+.pill-warn { background: #fbead0; color: #7c4a03; }
+.panel-note { color: var(--muted); font-size: 13px; margin: 8px 0; }
+.mini-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.mini-table th { text-align: left; font-size: 12px; color: var(--muted); background: #eef2ec; padding: 6px 8px; }
+.mini-table td { padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.mini-table small { display: block; color: var(--muted); font-size: 11px; }
+.tag { border-radius: 4px; padding: 1px 6px; font-size: 12px; background: #eef2f7; }
+.tag-ok { background: #dcefdd; color: #14532d; }
+.tag-warn { background: #fbead0; color: #7c4a03; }
+.side-foot { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 8px; }
+.inline-form { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.inline-form label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.inline-form input, .field-measure-input {
+  border: 1px solid #9eafa4;
+  border-radius: 6px;
+  padding: 8px;
+  font: inherit;
+  width: 130px;
+}
+.form-hint { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+.panel-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+.sheet-body { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-top: 10px; }
+.sheet-body div { background: #f7faf6; border: 1px dashed var(--border); border-radius: 8px; padding: 8px 10px; }
+.sheet-body span { display: block; font-size: 12px; color: var(--muted); }
+.sheet-body strong { font-size: 14px; }
+.dispatch-list p { margin: 6px 0; font-size: 13px; }
+.trace { margin-top: 10px; border-left: 3px solid #ab6e29; padding: 6px 12px; background: #fdf6ec; border-radius: 8px; font-size: 13px; }
+.trace h4 { margin: 0 0 4px; font-size: 13px; }
+.sync-list { margin: 10px 0 0; padding-left: 18px; font-size: 13px; }
+.sync-list li { margin: 4px 0; }
+.check-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.check-list li { display: grid; grid-template-columns: 64px 1fr; gap: 4px 10px; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; align-items: baseline; }
+.check-list li span { font-size: 12px; border-radius: 4px; padding: 1px 6px; justify-self: start; }
+.check-ok { border-left: 4px solid #175849; }
+.check-ok span { background: #dcefdd; color: #14532d; }
+.check-pending { border-left: 4px solid #ab6e29; }
+.check-pending span { background: #fbead0; color: #7c4a03; }
+.check-list small { grid-column: 2; color: var(--muted); font-size: 12px; }
+.last-message { margin: 12px 0 0; padding: 10px 14px; border-radius: 8px; background: #173c32; color: #e8f2ea; font-size: 13px; }
+.phone-card { background: #173c32; color: #e8f2ea; border-radius: 14px; padding: 14px 16px; max-width: 420px; margin-top: 10px; }
+.phone-title { font-size: 16px; font-weight: 700; margin: 0 0 2px; }
+.phone-sub { color: #a9c6b4; font-size: 12px; margin: 0 0 8px; }
+.phone-card ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7; }
+.entry-card { background: #23343a; }
